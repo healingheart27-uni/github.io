@@ -1,2 +1,2 @@
 # github.io
-Informational landing page for Emotion Code &amp;sessions (non-medical)
+Informational landing page for Emotion Code & Body Code sessions (non-medical)
